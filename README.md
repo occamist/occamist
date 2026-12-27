@@ -4,6 +4,17 @@ I'm Talha. I follow these [values](https://golang.org/conduct). Is 2026 the year
 
 [![Blog](https://img.shields.io/badge/Blog-occamist.dev-white?logo=hugo)](https://occamist.dev)
 
-> *"ระยะทางพิสูจน์ม้า กาลเวลาพิสูจน์คน"*
+<div align="center">
+  
+### *"ระยะทางพิสูจน์ม้า กาลเวลาพิสูจน์คน"*
+<sub>— *"Distance proves a horse, time proves a person."*</sub>
+  
+</div>
 
-> *"Lửa thử vàng, gian nan thử sức"*
+
+<div align="center">
+
+### *"Lửa thử vàng, gian nan thử sức"*
+<sub>— *"Fire tests gold, adversity tests strength."*</sub>
+
+</div>
