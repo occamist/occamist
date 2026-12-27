@@ -7,6 +7,5 @@ I'm Talha. I follow these [values](https://golang.org/conduct). Is 2026 the year
 <div align="center">
   
 ## *"ระยะทางพิสูจน์ม้า กาลเวลาพิสูจน์คน"*
-<sub>— *"Distance proves a horse, time proves a person."*</sub>
   
 </div>
